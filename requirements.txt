@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+langchain-chroma
+langchain-community
+pymupdf
+python-docx
+chromadb
+google-generativeai
+numpy
+streamlit
+python-dotenv
+tiktoken
